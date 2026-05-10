@@ -30,7 +30,7 @@ export default function Nav() {
   const [activeDot, setActiveDot] = useState<DotKey | null>(null);
 
   const locked = useRef(false);
-  const lockTimer = useRef<ReturnType<typeof setTimeout>>();
+  const lockTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   function lockAndSet(section: string | null) {
     setActiveSection(section);
